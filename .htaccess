@@ -1,0 +1,17 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+
+<FilesMatch "^(?:\.env|composer\.(?:json|lock)|database\.(?:example|local)\.php)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "\.(?:sql|sqlite|db)$">
+    Require all denied
+</FilesMatch>

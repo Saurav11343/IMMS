@@ -1,0 +1,7 @@
+/config/database.local.php
+/vendor/
+/.env
+/.idea/
+/.vscode/
+*.log
+/database/private/
